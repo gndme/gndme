@@ -1,17 +1,23 @@
 # gndme
 
-Building AI Operating Systems.
-
-I design and build software systems that help businesses operate through AI, workflow automation and modern product engineering.
+Building AI Operating Systems for businesses.
+I design and build AI Operating Systems that help businesses streamline operations, automate workflows and scale with intelligent software.
 
 ---
 
 ## Ecosystem
 
-- FIXORY Lab — Repair Operating System
-- TUCTAC Studio — Commerce Operating System
-- PlasticApp — Manufacturing Operating System
-- Tan Thanh Dung — Digital Transformation
+FIXORY Lab
+Repair Operating System
+
+TUCTAC Studio
+Commerce Operating System
+
+PlasticApp
+Manufacturing Operating System
+
+Tan Thanh Dung
+Manufacturing Digital Transformation
 
 ---
 
@@ -23,12 +29,23 @@ I design and build software systems that help businesses operate through AI, wor
 - Business Process Automation
 - AI Agents
 - Product Design
+- Knowledge Systems
+- Human-Centered Software
 
 ---
 
 ## Current Focus
 
-Designing software that simplifies how real businesses operate.
+Building the next generation of Business Operating Systems powered by AI.
+
+---
+
+## Principles
+
+- Workflow before CRUD
+- AI is a teammate, not a feature
+- Build for real businesses
+- Simplicity scales
 
 ---
 

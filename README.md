@@ -1,16 +1,37 @@
-## Hi there 👋
+# gndme
 
-<!--
-**gndme/gndme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building AI Operating Systems.
 
-Here are some ideas to get you started:
+I design and build software systems that help businesses operate through AI, workflow automation and modern product engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Ecosystem
+
+- FIXORY Lab — Repair Operating System
+- TUCTAC Studio — Commerce Operating System
+- PlasticApp — Manufacturing Operating System
+- Tan Thanh Dung — Digital Transformation
+
+---
+
+## Areas of Interest
+
+- AI Operating Systems
+- Workflow Engineering
+- Manufacturing Systems
+- Business Process Automation
+- AI Agents
+- Product Design
+
+---
+
+## Current Focus
+
+Designing software that simplifies how real businesses operate.
+
+---
+
+## Website
+
+https://gndme.github.io

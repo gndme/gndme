@@ -1,23 +1,18 @@
-# gndme
+# gndme — Lợi Mai Công Trung
 
-Building AI Operating Systems for businesses.
-I design and build AI Operating Systems that help businesses streamline operations, automate workflows and scale with intelligent software.
+**Lợi Mai Công Trung**, known online as **gndme**, is an independent systems architect and brand founder building workflow-first software for repair, niche commerce, manufacturing, and legal-service operations.
+
+[Website](https://gndme.github.io/) · [About gndme](https://gndme.github.io/about.html) · [Case Studies](https://gndme.github.io/case-studies.html)
 
 ---
 
 ## Ecosystem
 
-FIXORY Lab
-Repair Operating System
-
-TUCTAC Studio
-Commerce Operating System
-
-PlasticApp
-Manufacturing Operating System
-
-Tan Thanh Dung
-Manufacturing Digital Transformation
+- [FIXORY Lab](https://fixorylab.vn/) — Repair Operating System
+- [TUCTAC Studio](https://tuctac.net/) — Commerce & Studio Operating System
+- [PlasticApp / TÂN THANH DUNG](https://tanthanhdung.vn/) — Manufacturing Operating System
+- [TT25 Investment Consulting](https://tt25.vn/) — Legal & Immigration Service Operating System
+- [Arsvix](https://gndme.github.io/brands/arsvix/) — Industrial computer vision and automation R&D
 
 ---
 
@@ -46,9 +41,3 @@ Building the next generation of Business Operating Systems powered by AI.
 - AI is a teammate, not a feature
 - Build for real businesses
 - Simplicity scales
-
----
-
-## Website
-
-https://gndme.github.io

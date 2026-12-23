@@ -1,6 +1,6 @@
 # gndme — Lợi Mai Công Trung
 
-**Lợi Mai Công Trung** (`gndme` / `TrungLMC`) is a **Technical Founder & Operator** based in Ho Chi Minh City (Computer Science background, UIT – VNUHCM). I run revenue-generating studios on custom operational software, develop hardware and material ventures, and build production systems for B2B clients.
+I am **Lợi Mai Công Trung** (`gndme` / `TrungLMC`), with a Computer Science background from the University of Information Technology (UIT - VNUHCM), based in Ho Chi Minh City. I run two studios, FIXORY Lab (gaming gear repair and custom 3D parts) and TUCTAC Studio (1/12 figures sold in Vietnam and overseas since 2020), and I built the software that runs both of them: checkout, order tracking, inventory, repair workflows, and the pages that bring in search traffic (SEO, GEO, AEO). I also build internal systems for client businesses in manufacturing and legal services, alongside R&D projects like Arsvix and VEXA.
 
 [Website](https://gndme.github.io/) · [About](https://gndme.github.io/about.html) · [Brands](https://gndme.github.io/brands.html) · [Case Studies](https://gndme.github.io/case-studies.html) · [Journal](https://gndme.github.io/journal.html) · [Email](mailto:congtrung9910@gmail.com)
 
@@ -8,13 +8,13 @@
 
 ## Operated Brands (Live & Revenue-Generating)
 
-- **[FIXORY Lab](https://fixorylab.vn)** — Gaming hardware repair & 3D-resin custom studio across two labs in Ho Chi Minh City, running on an in-house Repair OS. ([Case Study](https://gndme.github.io/case-studies/fixory-lab/))
-- **[TUCTAC Studio](https://tuctac.net)** — D2C 1/12 collectible figure & soft-goods studio operating since 2020 (VND & USD), powered by a custom Commerce & Studio OS. ([Case Study](https://gndme.github.io/case-studies/tuctac-studio/))
+- **[FIXORY Lab](https://fixorylab.vn)** — Gaming hardware repair and 3D-resin custom studio across two labs in Ho Chi Minh City, running on an in-house Repair OS. ([Case Study](https://gndme.github.io/case-studies/fixory-lab/))
+- **[TUCTAC Studio](https://tuctac.net)** — D2C 1/12 collectible figure and soft-goods studio operating since 2020 (VND & USD), powered by a custom Commerce & Studio OS. ([Case Study](https://gndme.github.io/case-studies/tuctac-studio/))
 
 ## Active Ventures
 
 - **[Arsvix Robotics (RPS-01)](https://gndme.github.io/brands/arsvix/)** — Modular 6-DOF desktop robotic arm R&D (simulation, scripted CAD, and OpenCV calibration; pre-prototype).
-- **[VEXA](https://gndme.github.io/brands/vexa/)** — Smart glazing & PDLC electric film brand (pre-launch bilingual web platform and quoting CRM).
+- **[VEXA](https://gndme.github.io/brands/vexa/)** — Smart glazing and PDLC electric film brand (pre-launch bilingual web platform and quoting CRM).
 
 ## Client Production Systems
 

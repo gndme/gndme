@@ -21,17 +21,8 @@
 - **[TÂN THANH DUNG](https://tanthanhdung.vn)** — Corporate website and PlasticApp manufacturing operating system. ([Case Study](https://gndme.github.io/case-studies/tan-thanh-dung/))
 - **[TT25 Investment Consulting](https://tt25.vn)** — Public website and internal service operating system. ([Case Study](https://gndme.github.io/case-studies/tt25/))
 
-## Focus Areas
+## Stack & Work
 
-- Business Operating Systems & Workflow Engineering
-- Multi-Currency D2C Commerce (VND / USD)
-- Technical SEO, GEO & AEO (`SSG`, `JSON-LD`, `llms.txt`)
-- Backend Reliability (`FastAPI`, `PostgreSQL`, `State Machines`)
-- Robotics Simulation & Computer Vision (`OpenCV`, `Three.js`)
-
-## Principles
-
-- Workflow before CRUD
-- One source of truth from storefront to operations
-- Build for real businesses, verify in production
-- Keep docs aligned with what actually ships
+- **Web & Backend:** Next.js, TypeScript, FastAPI, PostgreSQL, Linux VPS
+- **Search & Commerce:** Static generation (SSG), JSON-LD, `llms.txt`, multi-currency D2C (VND / USD)
+- **Hardware & R&D:** Three.js, OpenCV, SciPy, SOLIDWORKS CAD

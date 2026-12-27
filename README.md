@@ -8,8 +8,12 @@ I am **Lợi Mai Công Trung** (`gndme` / `TrungLMC`), with a Computer Science b
 
 ## Operated Brands (Live & Revenue-Generating)
 
-- **[FIXORY Lab](https://fixorylab.vn)** — Gaming hardware repair and 3D-resin custom studio across two labs in Ho Chi Minh City (4.9/5 across 176 Google reviews), running on an in-house Repair OS. ([Case Study](https://gndme.github.io/case-studies/fixory-lab/))
+- **[FIXORY Lab](https://fixorylab.vn)** — Gaming hardware repair and 3D-resin custom studio across two labs in Ho Chi Minh City (4.9/5 across 176 Google reviews), running on an in-house Repair OS. ([Case Study](https://gndme.github.io/case-studies/fixory-lab/) · [Open Source Tester](https://github.com/gndme/fixory-gear-tester))
 - **[TUCTAC Studio](https://tuctac.net)** — D2C 1/12 collectible figure and soft-goods studio operating since 2020 (shipped to 15 countries & territories, VND & USD), powered by a custom Commerce & Studio OS. ([Case Study](https://gndme.github.io/case-studies/tuctac-studio/) · [3D STL Files](https://cults3d.com/en/users/gndme/3d-models))
+
+## Open Source
+
+- **[fixory-gear-tester](https://github.com/gndme/fixory-gear-tester)** — MIT-licensed browser hardware tester for gaming mice, mechanical keyboards, gamepads, and audio/mic with optional WebHID USB info.
 
 ## Active Ventures
 
